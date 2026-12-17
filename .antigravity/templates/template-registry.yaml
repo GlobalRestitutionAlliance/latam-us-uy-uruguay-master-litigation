@@ -1,0 +1,8 @@
+registry: Template Registry
+version: 1.0.0
+templates:
+  - federal-complaint.yaml
+  - memorandum-of-law.yaml
+  - motion-template.yaml
+  - discovery-matrix.yaml
+  - international-petition.yaml

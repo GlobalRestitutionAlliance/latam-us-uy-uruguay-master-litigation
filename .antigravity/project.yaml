@@ -1,0 +1,15 @@
+project:
+  id: LATAM-UY-MASTER-LITIGATION
+  name: "US-UY Uruguay Master Litigation"
+  version: 1.1.0
+  status: ACTIVE_SCAFFOLD
+  root_directory: W:\Legal\LATIN_AMERICA\US_UY_URUGUAY
+  target_sovereign: United States Government and associated actors (claims pending evidentiary verification)
+  temporal_scope: "Historical to Present (country-specific; to be verified)"
+  modules:
+    agents: agents/agent-registry.yaml
+    skills: skills/skill-registry.yaml
+    tools: tools/tool-registry.yaml
+    workflows: workflows/workflow-registry.yaml
+    templates: templates/template-registry.yaml
+    rules: rules/

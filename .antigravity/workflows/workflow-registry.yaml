@@ -1,0 +1,12 @@
+registry: Workflow Registry
+version: 1.0.0
+workflows:
+  - id: autonomous-expansion
+    file: autonomous-expansion.yaml
+    status: ACTIVE
+  - id: evidentiary-harvest
+    file: evidentiary-harvest.yaml
+    status: ACTIVE
+  - id: red-team-audit
+    file: red-team-audit.yaml
+    status: ACTIVE

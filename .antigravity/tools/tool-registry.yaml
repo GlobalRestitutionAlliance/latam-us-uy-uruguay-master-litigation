@@ -1,0 +1,6 @@
+registry: Tool Registry
+version: 1.0.0
+tools:
+  - id: cross-nation-toolkit
+    file: cross_nation_toolkit_manifest.yaml
+    status: ACTIVE
